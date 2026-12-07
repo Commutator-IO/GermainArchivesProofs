@@ -10,3 +10,4 @@ import Germain.NumberTheory.Naf4073Note
 import Germain.NumberTheory.Naf4073Triangular
 import Germain.Algebra.BigOperators.Naf4073PowerSums
 import Germain.NumberTheory.Naf4073Gersonides
+import Germain.NumberTheory.Fr9118Composition

@@ -27,7 +27,19 @@ The last three prove the general statements of the second part of the short arti
 (`docs/naf-4073/article.tex` in germain-project). All declarations are in the namespace
 `Germain.Naf4073`.
 
-`import GermainArchivesProofs` brings in all four. Lean's kernel checks every proof; the build treats
+- `Germain/NumberTheory/Fr9118Composition.lean`: Français 9118, f. 86 (Gallica view 92), Germain's
+  objection to the composition example of art. 243 of the *Disquisitiones*. Forms are written in
+  modern notation `(a, B, c)`. It proves Dirichlet's composition identity; the compositions
+  `(16,3,19) ∘ (8,1,37) = (8,−1,37)` (Gauss) and `(16,−3,19) ∘ (8,1,37) = (13,−2,23)` (Germain);
+  each step `g^k ∘ g = g^(k+1)` of the period of `g = (8,1,37)`; Gauss's reduction for
+  discriminant `−1180` (exactly eight reduced primitive forms, `classes_295`); that
+  `(8,−1,37)` and `(13,−2,23)` are not equivalent; the article's Proposition 3 in any abelian
+  group; and the discriminant `−44` example. Not formalised: that composition is well defined
+  on classes (hence the group structure), and that the opposite class is the inverse (art. 249),
+  which Proposition 3 takes as a hypothesis. Namespace `Germain.Fr9118`; it supports
+  `docs/fr-9118/article.tex` in germain-project.
+
+`import GermainArchivesProofs` brings in all five. Lean's kernel checks every proof; the build treats
 warnings as errors, so a `sorry` fails it.
 
 ## Versions

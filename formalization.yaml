@@ -9,7 +9,10 @@ project:
     triangular numbers of NAF 4073, f. 32v, and the general statements that extend Germain's
     computation (triangular numbers of products and powers, differences and sums of powers of
     consecutive triangular numbers, sums of odd powers as polynomials in T_n, uniqueness of
-    Lagrange's formula), built on Mathlib.
+    Lagrange's formula); and the computations behind Germain's objection to Gauss's composition
+    of binary quadratic forms in Français 9118, f. 86 (Dirichlet composition, the period of the
+    class of (8,1,37) for discriminant -1180, Gauss reduction, the two-pairs proposition), built
+    on Mathlib.
   authors:
     - name: "Michel Hua"
       orcid: "0009-0002-8304-0683"
@@ -20,7 +23,7 @@ project:
 
 classification:
   arxiv: ["math.NT", "math.HO"]
-  msc2020: ["03B35", "11B83", "01A50"]
+  msc2020: ["03B35", "11B83", "11E16", "01A50", "01A55"]
 
 sources:
   - title: "Sophie Germain, correspondence and papers, BnF NAF 4073"
@@ -34,9 +37,22 @@ sources:
     license: "public-domain"
     author_endorsement: "n/a"
 
+  - title: "Sophie Germain, correspondence, BnF Français 9118"
+    authors:
+      - "Sophie Germain"
+    id: "https://gallica.bnf.fr/ark:/12148/btv1b9007572p"
+    type: "manuscript"
+    location: "https://gallica.bnf.fr/ark:/12148/btv1b9007572p/f92.item"
+    relationship: "formalizes"
+    note: "f. 86 (view 92): the objection to the composition example of art. 243 of the Disquisitiones arithmeticae."
+    license: "public-domain"
+    author_endorsement: "n/a"
+
 status:
   scope: >-
-    The note of NAF 4073, f. 32v, and the general statements of the short article on it.
+    The note of NAF 4073, f. 32v, and the general statements of the short article on it; the
+    computations of the article on Français 9118, f. 86, except that composition is well defined
+    on classes and that the opposite class is the inverse, which are not formalised.
     Every build fails on any warning, hence on any sorry, and checks that every constant uses
     only the three standard axioms.
   sorry_count: 0
