@@ -8,4 +8,4 @@ scripts/CheckAxioms.lean is copied from
 https://github.com/Commutator-IO/GrothendieckArchivesProofs (Apache-2.0, same author).
 
 This repository requires Mathlib (Apache-2.0) as a Lake dependency, at commit
-715a03a90adf491de40fbec8b456c179a623435f (lakefile.toml); no Mathlib code is copied.
+6c9a0a07bbbce9b0205b16c83a17b8458f4bcdf9 (lakefile.toml); no Mathlib code is copied.

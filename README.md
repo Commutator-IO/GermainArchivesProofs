@@ -44,8 +44,8 @@ warnings as errors, so a `sorry` fails it.
 
 ## Versions
 
-- `lean-toolchain`: Lean `v4.35.0-rc4` (elan installs it on the first `lake` command);
-- `lake-manifest.json`: the exact commits of every dependency, Mathlib `715a03a` and its own
+- `lean-toolchain`: Lean `v4.36.0` (elan installs it on the first `lake` command);
+- `lake-manifest.json`: the exact commits of every dependency, Mathlib `6c9a0a0` and its own
   dependencies; `lakefile.toml` names Mathlib.
 
 These are the pins of germain-project's `lean/` directory, where the same proofs are kept.
